@@ -1,153 +1,137 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#741b3d">
-  <meta name="description" content="A little digital book of memories for Ishita, from Aayush.">
-  <title>Ishita & Aayush ❤️</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Dancing+Script:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-  <script src="script.js" defer></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#250d1b">
+<meta name="description" content="A little universe of memories, written with love.">
+<title>For You, My Love ❤️</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Dancing+Script:wght@500;600;700&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
 </head>
 <body>
-  <div id="particles" aria-hidden="true"></div>
-  <div id="hearts" aria-hidden="true"></div>
+<div class="grain"></div><div id="petals" aria-hidden="true"></div>
+<button class="music" id="musicBtn" type="button" aria-pressed="false"><span class="music-bars">♫</span><span id="musicLabel">Play our music</span></button>
+<header class="topline"><span> A LITTLE UNIVERSE OF US </span><span>✦</span><span>MADE WITH LOVE</span></header>
 
-  <button id="musicToggle" class="music-toggle" type="button" aria-pressed="false" title="Turn background music on or off">
-    <span class="music-icon">♫</span><span class="music-label">Music off</span>
-  </button>
+<main>
+<section class="hero" id="top">
+  <div class="hero-photo"></div><div class="hero-shade"></div>
+  <div class="hero-content">
+    <p class="eyebrow">For the girl who became my favourite feeling</p>
+    <p class="script tiny-script">a story only we could write</p>
+    <h1>Somewhere<br>between <em>hello</em><br>and forever<span class="heart">♥</span></h1>
+    <p class="hero-copy">I didn't know that a few messages, a shared reel and an ordinary hello could slowly become one of the most beautiful parts of my life.</p>
+    <button class="outline-btn" id="beginBtn">Come, let me show you <span>↓</span></button>
+  </div>
+  <div class="hero-bottom"><span>SCROLL SLOWLY, MY LOVE</span><span>♥</span></div>
+</section>
 
-  <main id="app">
-    <section id="coverPage" class="page active" aria-labelledby="coverHeading">
-      <div class="book">
-        <div class="book-shadow"></div>
-        <div class="cover">
-          <div class="cover-ornament">✦ &nbsp; ♥ &nbsp; ✦</div>
-          <div class="small-heart" aria-hidden="true">♥</div>
-          <p class="cover-subtitle">A Little Book Of</p>
-          <h1 id="coverHeading" class="cover-title">Ishita <span>&</span><br>Aayush</h1>
-          <div class="cover-rule"></div>
-          <p class="cover-quote">Every page inside exists because<br>you became one of my favourite<br>chapters.</p>
-          <button id="openBook" class="gold-button" type="button">Open Our Story <span>♥</span></button>
-          <p class="cover-footnote">A story written in little moments</p>
-        </div>
-      </div>
-    </section>
+<section class="intro section-pad">
+  <p class="eyebrow rose">Before you turn the page...</p>
+  <h2>I have a thousand things<br>in my heart. <em>Let's start here.</em></h2>
+  <p class="body-copy">This isn't just a website. It's my little way of keeping our moments close — the tiny beginnings, the days I replay in my head, and the feelings that grew quietly until they became impossible to hide.</p>
+  <div class="signature">Yours, Aayush <span>♥</span></div>
+</section>
 
-    <section id="lockPage" class="page" aria-labelledby="lockHeading">
-      <div class="glass-card lock-card">
-        <p class="eyebrow">A little secret</p>
-        <h2 id="lockHeading">Our Secret Door <span>♥</span></h2>
-        <p class="intro">Enter the day our story became real.</p>
-        <div class="pin-container" id="pinDisplay" aria-label="Eight digit password">
-          <span class="pin"></span><span class="pin"></span><span class="pin"></span><span class="pin"></span>
-          <span class="pin"></span><span class="pin"></span><span class="pin"></span><span class="pin"></span>
-        </div>
-        <p id="wrongPin" class="error-message" role="status" aria-live="polite"></p>
-        <div class="keypad" aria-label="Number keypad">
-          <button type="button" data-digit="1">1</button><button type="button" data-digit="2">2</button><button type="button" data-digit="3">3</button>
-          <button type="button" data-digit="4">4</button><button type="button" data-digit="5">5</button><button type="button" data-digit="6">6</button>
-          <button type="button" data-digit="7">7</button><button type="button" data-digit="8">8</button><button type="button" data-digit="9">9</button>
-          <button type="button" data-action="clear" aria-label="Clear password">♥</button><button type="button" data-digit="0">0</button><button type="button" data-action="backspace" aria-label="Delete last digit">⌫</button>
-        </div>
-        <p class="hint">A hint, just in case: <strong>26 September 2025</strong> 🙈</p>
-      </div>
-    </section>
+<section class="chapter chapter-dark" id="beginning">
+  <div class="chapter-heading"><span class="chapter-no">01 / THE BEGINNING</span><span class="ornament">✦</span></div>
+  <div class="chapter-grid">
+    <div class="chapter-text">
+      <p class="eyebrow">July 2024</p>
+      <h2>It started with<br><em>a little hello.</em></h2>
+      <p>Just Instagram messages. A few reels sent back and forth. Little replies that became longer conversations, and conversations that slowly became a part of the day.</p>
+      <p>I had no idea then that I would one day look back at those ordinary notifications with so much affection.</p>
+      <p class="hand">Who knew, right? ♥</p>
+    </div>
+    <figure class="portrait-frame tilt-left"><img src="assets/ishita-garden.jpg" alt="Ishita sitting among green plants"><figcaption>One of those faces that makes a moment feel softer.</figcaption></figure>
+  </div>
+</section>
 
-    <section id="loadingPage" class="page" aria-live="polite">
-      <div class="glass-card loading-card">
-        <div class="loader-heart">♥</div>
-        <p class="eyebrow">Just a moment</p>
-        <h2>Loading Our Memories...</h2>
-        <p id="loadingText" class="intro">Finding smiles...</p>
-        <div class="loading-line"><span></span></div>
-      </div>
-    </section>
+<section class="gallery-section section-pad">
+  <p class="eyebrow rose">A few reasons I smile</p>
+  <h2>Little glimpses of <em>you.</em></h2>
+  <p class="body-copy">Some photographs are of moments we shared. Some are simply you being you — and me quietly thinking how lucky I am to know you.</p>
+  <div class="photo-wall">
+    <figure class="photo-card tall"><img src="assets/ishita-soft-portrait.jpg" alt="Ishita in a soft black and white portrait"><figcaption>That smile I wish I could keep in my pocket.</figcaption></figure>
+    <figure class="photo-card"><img src="assets/ishita-blue-day.jpg" alt="Ishita smiling in a blue outfit"><figcaption>Beautiful, without even trying.</figcaption></figure>
+    <figure class="photo-card wide"><img src="assets/ishita-car-moment.jpg" alt="Ishita smiling during a car outing"><figcaption>And the candid moments are somehow my favourites.</figcaption></figure>
+  </div>
+  <p class="gallery-note">I could fill a thousand pages with photographs, and still never quite capture what I see when I look at you.</p>
+</section>
 
-    <section id="letterPage" class="page">
-      <article class="paper">
-        <div class="paper-tape"></div>
-        <p class="eyebrow">A note from my heart</p>
-        <h2 class="paper-top">Dear Ishita <span>♥</span></h2>
-        <p id="typedLetter" class="typed-letter"></p>
-        <button id="continueButton" class="primary-button" type="button" hidden>Turn the page <span>→</span></button>
-      </article>
-    </section>
+<section class="chapter chapter-rose" id="meetings">
+  <div class="chapter-heading"><span class="chapter-no">02 / FROM SCREEN TO REAL LIFE</span><span class="ornament">♥</span></div>
+  <div class="chapter-grid reverse">
+    <figure class="portrait-frame tilt-right"><img src="assets/together-cafe.jpg" alt="Aayush and Ishita together at a cafe"><figcaption>A real-life memory, one of my favourites.</figcaption></figure>
+    <div class="chapter-text">
+      <p class="eyebrow">26 September 2025</p>
+      <h2>The day the screen<br>became <em>real.</em></h2>
+      <p>Our first meeting. After all those messages and conversations, there you were — not on a screen, but right in front of me.</p>
+      <p>Then came 10 November, 23 November and 19 December. Different days, more memories, and a feeling that every meeting left me looking forward to the next one.</p>
+      <p class="hand">If only I could revisit those days for a little while. ♥</p>
+    </div>
+  </div>
+</section>
 
-    <section id="timelinePage" class="page">
-      <div class="content-card timeline-card">
-        <p class="eyebrow">The chapters so far</p>
-        <h2 class="section-title">Our Story <span>♥</span></h2>
-        <div class="timeline">
-          <article class="timeline-item"><span class="timeline-dot"></span><div><p class="timeline-date">Once upon a time</p><h3>Strangers</h3><p>Just two people who had no idea what destiny had planned.</p></div></article>
-          <article class="timeline-item"><span class="timeline-dot"></span><div><p class="timeline-date">A thousand little moments</p><h3>Countless Conversations</h3><p>Messages became comfort. Calls became memories. Ordinary days became a little brighter.</p></div></article>
-          <article class="timeline-item featured"><span class="timeline-dot">♥</span><div><p class="timeline-date">26 September 2025</p><h3>The First Meeting</h3><p>The day our conversations finally had smiles, eye contact and real memories.</p></div></article>
-          <article class="timeline-item"><span class="timeline-dot"></span><div><p class="timeline-date">The present</p><h3>Still Us</h3><p>Still learning, laughing and writing our favourite chapter together.</p></div></article>
-        </div>
-        <button class="next-button" data-next="countdownPage" type="button">Continue <span>♥</span></button>
-      </div>
-    </section>
+<section class="timeline-section section-pad" id="chapters">
+  <p class="eyebrow rose">The pages I never want to forget</p>
+  <h2>Every little moment<br>led me <em>closer to you.</em></h2>
+  <div class="timeline">
+    <article><span class="date">JULY 2024</span><div><h3>The first little messages</h3><p>Reels, replies, and the beginning of a conversation I never wanted to end.</p></div></article>
+    <article><span class="date">26 SEPTEMBER 2025</span><div><h3>Our first meeting</h3><p>When all those online conversations finally had a real-life smile.</p></div></article>
+    <article><span class="date">10 & 23 NOVEMBER 2025</span><div><h3>Seeing you again</h3><p>Two more dates that became part of our growing collection of memories.</p></div></article>
+    <article><span class="date">19 DECEMBER 2025</span><div><h3>Your birthday, another memory</h3><p>A day that was already special because it was the day you were born.</p></div></article>
+    <article><span class="date">NEW YEAR 2026 & AFTER</span><div><h3>More time, more us</h3><p>We began meeting more regularly. Slowly, seeing you became something I looked forward to.</p></div></article>
+    <article class="milestone"><span class="date">12 AUGUST 2026</span><div><h3>I admitted it to myself</h3><p>I like her. Not just a little. And maybe I had known it for longer than I was ready to admit.</p></div></article>
+    <article class="milestone"><span class="date">3 OCTOBER 2026</span><div><h3>Three words on a scooty ride</h3><p>You were riding, I was sitting behind you, and somewhere along that ride I finally said: <em>I love you.</em></p></div></article>
+    <article class="milestone"><span class="date">18 OCTOBER 2026</span><div><h3>Our first hug 🙈</h3><p>The back seat of my car. One hug. A memory I know I'll carry with me for a very long time.</p></div></article>
+  </div>
+</section>
 
-    <section id="countdownPage" class="page">
-      <div class="content-card countdown-card">
-        <p class="eyebrow">Every second is a little memory</p>
-        <h2 class="section-title">Together Since <span>♥</span></h2>
-        <div id="flipCountdown" class="countdown-grid" aria-live="off">
-          <div class="flip-box"><strong id="days">0</strong><span>Days</span></div>
-          <div class="flip-box"><strong id="hours">00</strong><span>Hours</span></div>
-          <div class="flip-box"><strong id="minutes">00</strong><span>Minutes</span></div>
-          <div class="flip-box"><strong id="seconds">00</strong><span>Seconds</span></div>
-        </div>
-        <p class="countdown-note">And somehow, there are still so many favourite moments waiting for us.</p>
-        <button class="next-button" data-next="plannerPage" type="button">Plan Our Next Date <span>♥</span></button>
-      </div>
-    </section>
+<section class="memory-break">
+  <img src="assets/together-candid.jpg" alt="A candid moment together">
+  <div class="memory-overlay"><p class="script">If I could pause one moment...</p><h2>I'd probably choose<br>one where I'm <em>with you.</em></h2></div>
+</section>
 
-    <section id="plannerPage" class="page">
-      <div class="content-card planner-card">
-        <p class="eyebrow">A new page, just for us</p>
-        <h2 class="section-title">Our Next Adventure <span>♥</span></h2>
-        <p class="intro">Choose a day. Let's make another favourite memory.</p>
-        <label class="field-label" for="datePicker">Our date</label>
-        <input type="date" id="datePicker">
-        <p class="field-label">What sounds lovely?</p>
-        <div class="planner-buttons" id="activityChoices">
-          <button class="choice" type="button" aria-pressed="false">☕ <span>Coffee</span></button>
-          <button class="choice" type="button" aria-pressed="false">🍝 <span>Dinner</span></button>
-          <button class="choice" type="button" aria-pressed="false">🚗 <span>Long Drive</span></button>
-          <button class="choice" type="button" aria-pressed="false">🌅 <span>Sunset</span></button>
-          <button class="choice" type="button" aria-pressed="false">🎬 <span>Movie</span></button>
-          <button class="choice" type="button" aria-pressed="false">💬 <span>Deep Talks</span></button>
-          <button class="choice" type="button" aria-pressed="false">✨ <span>Surprise Me</span></button>
-          <button class="choice" type="button" aria-pressed="false">🌌 <span>Stargazing</span></button>
-        </div>
-        <label class="field-label" for="note">A tiny message for me</label>
-        <textarea id="note" rows="3" placeholder="Anything your heart wants to say... ❤️"></textarea>
-        <p id="plannerError" class="error-message" role="status" aria-live="polite"></p>
-        <button id="finish" class="primary-button" type="button">Complete Our Story <span>♥</span></button>
-      </div>
-    </section>
+<section class="letter-section section-pad" id="letter">
+  <div class="letter-paper">
+    <div class="wax">♥</div>
+    <p class="eyebrow">A letter I want you to keep</p>
+    <h2>My dearest,</h2>
+    <div class="letter-body">
+      <p>Sometimes I think about how unexpectedly you became such a beautiful part of my life. We didn't begin with grand promises. We began with messages, reels, little conversations and the simple happiness of hearing from each other.</p>
+      <p>And then, one day, you weren't just someone I talked to. You became someone I missed. Someone whose smile could stay in my mind long after we had said goodbye. Someone I wanted to make more memories with.</p>
+      <p>I still remember that scooty ride on 3 October — you in front, me sitting behind, and those three words finally finding their way out of my heart. I love you. And I remember our first hug on 18 October, a small moment that meant so much to me.</p>
+      <p>I don't know every page that life has waiting for us. But I know this: I want to keep showing up, keep choosing you, keep laughing with you, and keep making ordinary days feel special. I want to be there for your happy days and your difficult ones. I want to learn you, understand you and love you in all the little ways that matter.</p>
+      <p>Thank you for being you. Thank you for becoming a memory-maker, a smile-bringer and a person my heart feels at home with.</p>
+      <p>And if I could go back to July 2024, knowing everything that was waiting for us, I'd still reply to that very first message. Every single time.</p>
+    </div>
+    <p class="letter-sign">With all my love,<br><span>Aayush</span> ♥</p>
+  </div>
+</section>
 
-    <section id="finalPage" class="page">
-      <div class="content-card ending">
-        <div class="big-heart" aria-hidden="true">♥</div>
-        <p class="eyebrow">One more thing...</p>
-        <h2>Now it's my turn<br>to make it unforgettable.</h2>
-        <p class="ending-copy">No matter where life takes us, I hope we never stop creating little memories together.</p>
-        <div class="final-names">Ishita <span>♥</span> Aayush</div>
-        <div class="final-divider">✦ &nbsp; ✦ &nbsp; ✦</div>
-        <p class="ps-note">P.S. I'd still choose you in every timeline. ❤️</p>
-        <div class="summary" id="planSummary"></div>
-        <div class="final-actions">
-          <button id="sharePlan" class="primary-button" type="button">Send Our Plan to Aayush ♥</button>
-          <button id="replay" class="text-button" type="button">Read our story again ↺</button>
-        </div>
-      </div>
-    </section>
-  </main>
-  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+<section class="birthday-section" id="birthday">
+  <div class="birthday-glow"></div>
+  <p class="eyebrow">A little early, but from the whole of my heart</p>
+  <p class="script birthday-script">For your special day...</p>
+  <h2>19 <span>♥</span> December</h2>
+  <p class="birthday-message">I hope this new year of your life brings you the gentlest happiness, the biggest reasons to smile, and all the beautiful things your heart has been wishing for.</p>
+  <p class="birthday-message">And selfishly, I hope I get to be beside you for many of those smiles.</p>
+  <div class="birthday-photo"><img src="assets/together-illustrated.jpg" alt="A stylised illustration of Ishita and Aayush together"></div>
+  <h3>Happy Birthday, my love.</h3>
+  <p class="script closing">I love you. More than these pages can ever say. ♥</p>
+  <button id="surpriseBtn" class="gold-btn">One last little surprise ✨</button>
+  <div id="surprise" class="surprise" hidden>
+    <p class="script">If there are a million little beginnings in this world...</p>
+    <h3>I'd still want ours. ❤️</h3>
+    <p>Here's to every tomorrow we haven't lived yet.</p>
+  </div>
+</section>
+<footer><span>MADE WITH LOVE, JUST FOR YOU</span><span>ISHITA ♥ AAYUSH</span><a href="#top">BACK TO THE BEGINNING ↑</a></footer>
+</main>
 </body>
 </html>
