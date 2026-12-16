@@ -1,25 +1,31 @@
 ISHITA & AAYUSH — A LITTLE UNIVERSE OF US
 =========================================
 
-Upload the contents of this folder to the root of your existing GitHub Pages
-repository, keeping the assets folder intact.
+This version restores a romantic JavaScript password welcome screen.
 
-Files:
-- index.html
-- style.css
-- script.js
-- assets/ (the selected photographs)
+PASSWORD: 26092025
 
-Music:
+Wrong-password message:
+"Hmm... this little secret is meant for someone special. Try our special day again. 🙈❤️"
+
+The lock appears before the story. Tap the little envelope, enter the password,
+and unlock the memories, photographs and birthday letter.
+
+MUSIC:
 The music control generates a soft original piano-like ambient loop using
 Web Audio. Browsers require a user tap before audio can start. Tap Play our
 music; tap Pause our music to stop it. No third-party song or MP3 is included.
 
-Photos:
-Solo portraits are used as portraits of Ishita. Only the shared photographs
-are presented as moments of you together. Some source uploads were screenshots
-with app/status bars, so those were deliberately not used.
+PHOTOS:
+Solo portraits are used as portraits of Ishita. Shared photographs are used
+for shared memories. Keep the assets folder alongside index.html.
 
-Privacy:
-This is a static website. No photos or messages are uploaded to a server by
-the site. Anyone with access to the public GitHub Pages URL can view it.
+IMPORTANT SECURITY NOTE:
+This is a playful front-end lock only. The password is present in script.js,
+and the website files/photos remain publicly accessible to anyone who knows
+their URLs or inspects the source. It is not real access control. We can move
+to Cloudflare server-side authentication later.
+
+GITHUB PAGES UPDATE:
+Replace index.html, style.css, script.js and README.txt in the repository.
+Keep the existing assets folder and its seven photographs.

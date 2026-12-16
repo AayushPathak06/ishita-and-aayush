@@ -1,5 +1,39 @@
 (() => {
 "use strict";
+
+const STORY_PASSWORD = "26092025";
+const lockScreen = document.getElementById("lockScreen");
+const passwordForm = document.getElementById("passwordForm");
+const passwordInput = document.getElementById("storyPassword");
+const lockError = document.getElementById("lockError");
+const envelopeButton = document.getElementById("unlockEnvelope");
+
+if (envelopeButton) {
+  envelopeButton.addEventListener("click", () => {
+    envelopeButton.classList.toggle("opened");
+    passwordInput.focus();
+  });
+}
+if (passwordForm) {
+  passwordForm.addEventListener("submit", (event) => {
+    event.preventDefault();
+    const entered = passwordInput.value.trim();
+    if (entered !== STORY_PASSWORD) {
+      lockError.textContent = "Hmm... this little secret is meant for someone special. Try our special day again. 🙈❤️";
+      passwordInput.value = "";
+      passwordInput.focus();
+      return;
+    }
+    lockError.textContent = "";
+    document.body.classList.remove("is-locked");
+    lockScreen.classList.add("leaving");
+    window.setTimeout(() => {
+      lockScreen.remove();
+      document.getElementById("beginning")?.scrollIntoView({behavior:"smooth"});
+    }, 780);
+  });
+}
+
 const $ = id => document.getElementById(id);
 $("beginBtn").addEventListener("click", () => $("beginning").scrollIntoView({behavior:"smooth"}));
 $("surpriseBtn").addEventListener("click", () => {

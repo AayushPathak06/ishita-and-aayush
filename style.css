@@ -5,3 +5,34 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}}
 
 #petals{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:15}.petal{position:absolute;bottom:-30px;color:#d987a0;opacity:0;animation:petalRise linear forwards;text-shadow:0 2px 9px #8d345044}@keyframes petalRise{0%{transform:translateY(0) rotate(0);opacity:0}12%{opacity:.45}85%{opacity:.3}100%{transform:translateY(-115vh) rotate(160deg);opacity:0}}
+
+
+/* Password welcome screen */
+body.is-locked{overflow:hidden}
+body.is-locked main,body.is-locked .topline,body.is-locked .music{visibility:hidden}
+.lock-screen{position:fixed;inset:0;z-index:1000;display:grid;place-items:center;overflow:auto;padding:35px 18px;background:radial-gradient(ellipse at 50% 28%,#71304d 0%,#351327 52%,#1c0915 100%);color:#fff5ef;transition:opacity .75s ease,visibility .75s ease}
+.lock-screen::before,.lock-screen::after{content:"";position:absolute;width:260px;height:260px;border:1px solid #e4c28a25;border-radius:50%;pointer-events:none}
+.lock-screen::before{top:-120px;left:-100px}.lock-screen::after{right:-130px;bottom:-120px}
+.lock-glow{position:absolute;inset:0;background:radial-gradient(circle at 50% 45%,#f1c6d51b,transparent 48%);pointer-events:none}
+.lock-card{position:relative;width:min(100%,490px);padding:42px 28px 35px;text-align:center;border:1px solid #e7c99555;background:#fff8f009;box-shadow:0 25px 90px #09030a55;backdrop-filter:blur(8px)}
+.lock-seal{width:54px;height:54px;margin:-69px auto 28px;display:grid;place-items:center;border-radius:50%;background:linear-gradient(135deg,#e9c58c,#a96b4e);color:#61233d;font-size:1.45rem;box-shadow:0 8px 25px #0004}
+.lock-kicker{font-size:1.8rem;color:#f0c8d2;margin:12px 0}
+.lock-card h1{font:500 clamp(2.9rem,10vw,4.5rem)/.9 'Cormorant Garamond',serif;margin:14px 0 18px;color:#fff5ef}
+.lock-card h1 em{color:#e9b7c5;font-weight:400}
+.lock-copy{max-width:360px;margin:0 auto;color:#ead5db;font-size:.83rem;line-height:1.9}
+.lock-envelope{position:relative;display:block;width:112px;height:78px;margin:28px auto 25px;border:1px solid #f0d5bc;background:linear-gradient(145deg,#f4dfd0,#d9b5a8);clip-path:polygon(0 0,100% 0,100% 100%,0 100%);cursor:pointer;box-shadow:0 8px 20px #0003}
+.lock-envelope:before{content:"";position:absolute;inset:0;background:linear-gradient(35deg,transparent 49%,#b9817d 50%,transparent 51%),linear-gradient(-35deg,transparent 49%,#c58f88 50%,transparent 51%)}
+.envelope-heart{position:relative;z-index:1;color:#9b3455;font-size:1.6rem;top:16px}
+.envelope-hint{position:absolute;bottom:-22px;left:0;width:100%;color:#e8c6ce;font-size:.58rem;letter-spacing:1.5px;text-transform:uppercase}
+.password-form{max-width:330px;margin:35px auto 0;text-align:left}
+.password-form label{display:block;margin-bottom:9px;color:#f2d9dc;font-size:.72rem;letter-spacing:1.5px;text-transform:uppercase}
+.password-form input{width:100%;padding:15px 16px;border:1px solid #e7c7cb88;border-radius:3px;background:#fffaf1;color:#4a2636;font:500 1rem Manrope;letter-spacing:3px;text-align:center;outline:none}
+.password-form input:focus{border-color:#e9c58c;box-shadow:0 0 0 3px #e9c58c22}
+.password-form input::placeholder{color:#ad9298;letter-spacing:.5px;font-size:.78rem}
+.lock-error{min-height:22px;margin:8px 0 4px;color:#ffd0d6;font-size:.75rem;text-align:center}
+.unlock-btn{width:100%;margin:5px 0 0}
+.lock-footnote{margin:22px 0 0;color:#d8b7c1;font:1.25rem 'Dancing Script',cursive}
+.lock-screen.leaving{opacity:0;visibility:hidden;pointer-events:none}
+@media(max-width:420px){.lock-card{padding:38px 20px 30px}.lock-seal{margin-top:-65px}}
+
+.lock-envelope.opened{transform:translateY(-3px) scale(1.06);filter:brightness(1.08);transition:transform .25s ease,filter .25s ease}
