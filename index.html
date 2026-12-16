@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#741b3d">
+  <meta name="description" content="A little digital book of memories for Ishita, from Aayush.">
+  <title>Ishita & Aayush ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Dancing+Script:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div id="particles" aria-hidden="true"></div>
+  <div id="hearts" aria-hidden="true"></div>
+
+  <button id="musicToggle" class="music-toggle" type="button" aria-pressed="false" title="Turn background music on or off">
+    <span class="music-icon">♫</span><span class="music-label">Music off</span>
+  </button>
+
+  <main id="app">
+    <section id="coverPage" class="page active" aria-labelledby="coverHeading">
+      <div class="book">
+        <div class="book-shadow"></div>
+        <div class="cover">
+          <div class="cover-ornament">✦ &nbsp; ♥ &nbsp; ✦</div>
+          <div class="small-heart" aria-hidden="true">♥</div>
+          <p class="cover-subtitle">A Little Book Of</p>
+          <h1 id="coverHeading" class="cover-title">Ishita <span>&</span><br>Aayush</h1>
+          <div class="cover-rule"></div>
+          <p class="cover-quote">Every page inside exists because<br>you became one of my favourite<br>chapters.</p>
+          <button id="openBook" class="gold-button" type="button">Open Our Story <span>♥</span></button>
+          <p class="cover-footnote">A story written in little moments</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="lockPage" class="page" aria-labelledby="lockHeading">
+      <div class="glass-card lock-card">
+        <p class="eyebrow">A little secret</p>
+        <h2 id="lockHeading">Our Secret Door <span>♥</span></h2>
+        <p class="intro">Enter the day our story became real.</p>
+        <div class="pin-container" id="pinDisplay" aria-label="Eight digit password">
+          <span class="pin"></span><span class="pin"></span><span class="pin"></span><span class="pin"></span>
+          <span class="pin"></span><span class="pin"></span><span class="pin"></span><span class="pin"></span>
+        </div>
+        <p id="wrongPin" class="error-message" role="status" aria-live="polite"></p>
+        <div class="keypad" aria-label="Number keypad">
+          <button type="button" data-digit="1">1</button><button type="button" data-digit="2">2</button><button type="button" data-digit="3">3</button>
+          <button type="button" data-digit="4">4</button><button type="button" data-digit="5">5</button><button type="button" data-digit="6">6</button>
+          <button type="button" data-digit="7">7</button><button type="button" data-digit="8">8</button><button type="button" data-digit="9">9</button>
+          <button type="button" data-action="clear" aria-label="Clear password">♥</button><button type="button" data-digit="0">0</button><button type="button" data-action="backspace" aria-label="Delete last digit">⌫</button>
+        </div>
+        <p class="hint">A hint, just in case: <strong>26 September 2025</strong> 🙈</p>
+      </div>
+    </section>
+
+    <section id="loadingPage" class="page" aria-live="polite">
+      <div class="glass-card loading-card">
+        <div class="loader-heart">♥</div>
+        <p class="eyebrow">Just a moment</p>
+        <h2>Loading Our Memories...</h2>
+        <p id="loadingText" class="intro">Finding smiles...</p>
+        <div class="loading-line"><span></span></div>
+      </div>
+    </section>
+
+    <section id="letterPage" class="page">
+      <article class="paper">
+        <div class="paper-tape"></div>
+        <p class="eyebrow">A note from my heart</p>
+        <h2 class="paper-top">Dear Ishita <span>♥</span></h2>
+        <p id="typedLetter" class="typed-letter"></p>
+        <button id="continueButton" class="primary-button" type="button" hidden>Turn the page <span>→</span></button>
+      </article>
+    </section>
+
+    <section id="timelinePage" class="page">
+      <div class="content-card timeline-card">
+        <p class="eyebrow">The chapters so far</p>
+        <h2 class="section-title">Our Story <span>♥</span></h2>
+        <div class="timeline">
+          <article class="timeline-item"><span class="timeline-dot"></span><div><p class="timeline-date">Once upon a time</p><h3>Strangers</h3><p>Just two people who had no idea what destiny had planned.</p></div></article>
+          <article class="timeline-item"><span class="timeline-dot"></span><div><p class="timeline-date">A thousand little moments</p><h3>Countless Conversations</h3><p>Messages became comfort. Calls became memories. Ordinary days became a little brighter.</p></div></article>
+          <article class="timeline-item featured"><span class="timeline-dot">♥</span><div><p class="timeline-date">26 September 2025</p><h3>The First Meeting</h3><p>The day our conversations finally had smiles, eye contact and real memories.</p></div></article>
+          <article class="timeline-item"><span class="timeline-dot"></span><div><p class="timeline-date">The present</p><h3>Still Us</h3><p>Still learning, laughing and writing our favourite chapter together.</p></div></article>
+        </div>
+        <button class="next-button" data-next="countdownPage" type="button">Continue <span>♥</span></button>
+      </div>
+    </section>
+
+    <section id="countdownPage" class="page">
+      <div class="content-card countdown-card">
+        <p class="eyebrow">Every second is a little memory</p>
+        <h2 class="section-title">Together Since <span>♥</span></h2>
+        <div id="flipCountdown" class="countdown-grid" aria-live="off">
+          <div class="flip-box"><strong id="days">0</strong><span>Days</span></div>
+          <div class="flip-box"><strong id="hours">00</strong><span>Hours</span></div>
+          <div class="flip-box"><strong id="minutes">00</strong><span>Minutes</span></div>
+          <div class="flip-box"><strong id="seconds">00</strong><span>Seconds</span></div>
+        </div>
+        <p class="countdown-note">And somehow, there are still so many favourite moments waiting for us.</p>
+        <button class="next-button" data-next="plannerPage" type="button">Plan Our Next Date <span>♥</span></button>
+      </div>
+    </section>
+
+    <section id="plannerPage" class="page">
+      <div class="content-card planner-card">
+        <p class="eyebrow">A new page, just for us</p>
+        <h2 class="section-title">Our Next Adventure <span>♥</span></h2>
+        <p class="intro">Choose a day. Let's make another favourite memory.</p>
+        <label class="field-label" for="datePicker">Our date</label>
+        <input type="date" id="datePicker">
+        <p class="field-label">What sounds lovely?</p>
+        <div class="planner-buttons" id="activityChoices">
+          <button class="choice" type="button" aria-pressed="false">☕ <span>Coffee</span></button>
+          <button class="choice" type="button" aria-pressed="false">🍝 <span>Dinner</span></button>
+          <button class="choice" type="button" aria-pressed="false">🚗 <span>Long Drive</span></button>
+          <button class="choice" type="button" aria-pressed="false">🌅 <span>Sunset</span></button>
+          <button class="choice" type="button" aria-pressed="false">🎬 <span>Movie</span></button>
+          <button class="choice" type="button" aria-pressed="false">💬 <span>Deep Talks</span></button>
+          <button class="choice" type="button" aria-pressed="false">✨ <span>Surprise Me</span></button>
+          <button class="choice" type="button" aria-pressed="false">🌌 <span>Stargazing</span></button>
+        </div>
+        <label class="field-label" for="note">A tiny message for me</label>
+        <textarea id="note" rows="3" placeholder="Anything your heart wants to say... ❤️"></textarea>
+        <p id="plannerError" class="error-message" role="status" aria-live="polite"></p>
+        <button id="finish" class="primary-button" type="button">Complete Our Story <span>♥</span></button>
+      </div>
+    </section>
+
+    <section id="finalPage" class="page">
+      <div class="content-card ending">
+        <div class="big-heart" aria-hidden="true">♥</div>
+        <p class="eyebrow">One more thing...</p>
+        <h2>Now it's my turn<br>to make it unforgettable.</h2>
+        <p class="ending-copy">No matter where life takes us, I hope we never stop creating little memories together.</p>
+        <div class="final-names">Ishita <span>♥</span> Aayush</div>
+        <div class="final-divider">✦ &nbsp; ✦ &nbsp; ✦</div>
+        <p class="ps-note">P.S. I'd still choose you in every timeline. ❤️</p>
+        <div class="summary" id="planSummary"></div>
+        <div class="final-actions">
+          <button id="sharePlan" class="primary-button" type="button">Send Our Plan to Aayush ♥</button>
+          <button id="replay" class="text-button" type="button">Read our story again ↺</button>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
